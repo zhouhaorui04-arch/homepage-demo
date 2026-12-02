@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ZZHR 的个人主页，记录金融、数据分析和课程项目。">
+  <title>ZZHR · 个人主页</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f2f6f4; color: #142b24; font: 1rem/1.7 system-ui, sans-serif; }
+    header, main, footer { max-width: 65rem; margin: auto; padding-inline: clamp(1.25rem, 5vw, 3rem); }
+    header { display: flex; justify-content: space-between; gap: 1rem; align-items: center; padding-block: 1.25rem; }
+    a { color: inherit; text-underline-offset: .3em; }
+    a:focus-visible { outline: 2px solid #00805f; outline-offset: 4px; }
+    .hero { padding: clamp(2rem, 8vw, 5rem); background: #153d32; border-radius: 1.5rem; color: #fff; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font-size: clamp(3rem, 10vw, 6.5rem); line-height: 1.05; letter-spacing: -.045em; }
+    .hero p { max-width: 34ch; margin-top: 1.35rem; color: #daeee6; font-size: 1.2rem; }
+    #topics { padding-block: 2.5rem; }
+    h2 { margin-bottom: 1rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 1rem; }
+    article { padding: 1.25rem; border: 1px solid #c7d9d0; border-radius: 1rem; background: #fff; }
+    article p { margin-top: .4rem; color: #3e5950; }
+    footer { padding-bottom: 2rem; color: #3e5950; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>ZZHR</strong>
+    <nav aria-label="页面导航"><a href="#topics">学习方向</a></nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="intro">
+      <h1 id="intro">你好，我是 ZZHR</h1>
+      <p>我关注金融与数据分析。这里会用来记录课程笔记和动手做的小项目。</p>
+    </section>
+    <section id="topics" aria-labelledby="topics-title">
+      <h2 id="topics-title">学习方向</h2>
+      <div class="grid">
+        <article><h3>公司金融</h3><p>从三张财务报表理解公司的经营表现，练习财务分析与估值。</p></article>
+        <article><h3>数据分析</h3><p>用计量方法和数据工具整理数据，检验假设。</p></article>
+        <article><h3>网页实践</h3><p>这个主页是我的第一个课程网页，用来练习代码托管和静态部署。</p></article>
+      </div>
+    </section>
+  </main>
+  <footer>ZZHR · 个人主页</footer>
+</body>
+</html>
